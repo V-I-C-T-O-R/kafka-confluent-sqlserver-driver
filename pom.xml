@@ -30,7 +30,7 @@
         <url>https://github.com/jcustenborder/kafka-connect-cdc-mssql/issues</url>
     </issueManagement>
     <properties>
-        <sql.server.version>6.4.0.jre8</sql.server.version>
+        <sql.server.version>10.2.4.jre8</sql.server.version>
         <kafka.connect.cdc.version>[0.0.1.2,0.1.1000)</kafka.connect.cdc.version>
     </properties>
     <build>
